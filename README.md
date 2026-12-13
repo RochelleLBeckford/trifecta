@@ -1,6 +1,6 @@
 <!-- & This creates a banner for the ReadMe -->
 <div align="center">
-    <img src="img/empress-in-royal-gold-kissed-by-the-sun-gazing-upon-her-kingdom.png" alt="Empress in Royal Gold Kissed by the Sun Gazing Upon Her Kingdom" width="90%" height="375">
+    <img src="img/empress-in-royal-gold-kissed-by-the-sun-gazing-upon-her-kingdom.png" alt="Empress in Royal Gold Kissed by the Sun Gazing Upon Her Kingdom" width="90%" height="450">
 </div>
 
 <h1 align="center">🌸 The Trifecta: HTML, CSS, & JavaScript 🌸</h1>
