@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>Chill Pill</title>
+        <!-- & Styling the webpage -->
+        <link
+            rel="stylesheet"
+            href="style.css"
+        />
+        <!-- & Brings the webpage to life -->
+        <script
+            src="script.js"
+            defer
+        ></script>
+    </head>
+    <body>
+        <!-- & Header: Banner, Logo, Title -->
+        <header>
+            <header-banner class="flex-container">
+                <img
+                    class="header-img"
+                    src="img/a-header/maiden-lounging-in-the-cherry-blossom-tree-watching-the-calm-of-night.png"
+                    alt="Maiden Lounging In The Cherry Blossom Tree Watching The Calm Of Night"
+                />
+                <hr class="vertical-divider" />
+                <h1>Chill Pill</h1>
+                <hr class="vertical-divider" />
+                <img
+                    class="header-img"
+                    src="img/a-header/maiden-lounging-in-the-cherry-blossom-tree-watching-the-calm-of-night.png"
+                    alt="Maiden Lounging In The Cherry Blossom Tree Watching The Calm Of Night"
+                />
+            </header-banner>
+
+            <nav>
+                <ul>
+                    <li class="nav-list">
+                        <a href="chill-pill.html">Go To The Chill Pill Page</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <br />
+        <hr class="header-divider" />
+        <br />
+
+        <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+        <!-- & Main -->
+        <main>
+            <section>
+                <h2>Events</h2>
+                <hr class="title-divider" />
+                <br />
+
+                <ul>
+                    <li>
+                        Most sites can interact with rendered HTML code and make
+                        changes happen on the spot. This includes:
+                        <ul>
+                            <li>Clicking a button on the site.</li>
+                            <li>Hovering over something with the mouse.</li>
+                            <li>Filling out and submitting a form.</li>
+                            <li>Using one of the keys on your keyboard.</li>
+                        </ul>
+                    </li>
+                    <li>All of these are an example of <b>events</b>.</li>
+                    <li>
+                        While HTML is where the events may take place,
+                        JavaScript is where we set them up. This is done with a
+                        DOM method called <b>.addEventListener( )</b>.
+                    </li>
+                    <li>
+                        When you select an element, you can use
+                        <b>.addEventListener( )</b> to run a function on that
+                        element if the user performs a specific action, such as
+                        clicking or hovering:
+                    </li>
+                </ul>
+                <figure>
+                    <img
+                        class="add-event-listener-code"
+                        src="img/b-main/a-add-event-listener.png"
+                        alt="Add Event Listener Example"
+                    />
+                </figure>
+                <ul>
+                    <li>
+                        In the above example, <b>.addEventListener( )</b> to
+                        attach a <b>"click"</b> event to the selected
+                        <b>likeButton</b>. When clicked, a function updates the
+                        <b>.innerText</b> of the selected
+                        <b>likeCount</b> element and increments it by 1, via the
+                        <b>numberOfLikes</b> variable.
+                    </li>
+                </ul>
+                <figure>
+                    <img
+                        class="event-listener-img"
+                        src="img/b-main/b-add-event-listener-number-of-likes.png"
+                        alt="Add Event Listener Number Of Likes"
+                    />
+                    <img
+                        class="event-listener-img"
+                        src="img/b-main/c-add-event-listener-number-of-likes-increase.png"
+                        alt="Add Event Listener Number Of Likes Increases"
+                    />
+                </figure>
+            </section>
+        </main>
+        <br />
+        <hr class="main-divider" />
+        <br />
+
+        <!-- & Footer: copyright, links to sources, footnotes -->
+        <footer class="flex-container">
+            <img
+                class="footer-img"
+                src="img/c-footer/maiden-lounging-in-the-cherry-blossom-tree-watching-the-calm-of-night.png"
+                alt="Maiden Lounging In The Cherry Blossom Tree Watching The Calm Of Night"
+            />
+            <hr class="vertical-divider" />
+            <p>&copy; 2026 EtariaL33. All rights reserved.</p>
+            <hr class="vertical-divider" />
+            <img
+                class="footer-img"
+                src="img/c-footer/maiden-lounging-in-the-cherry-blossom-tree-watching-the-calm-of-night.png"
+                alt="Maiden Lounging In The Cherry Blossom Tree Watching The Calm Of Night"
+            />
+        </footer>
+    </body>
+</html>

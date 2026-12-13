@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--& Title of the Webpage -->
+    <title>The DOM</title>
+    <!-- & Link the CSS file to add some style to the webpage -->
+    <link rel="stylesheet" href="style.css">
+    <!-- & Link the JS file to bring the webpage to life -->
+    <script src="script.js"></script>
+    <!--
+    ~ <script> can be placed in the <head> element or at the bottom of the <body> element
+    ~ Common way is to link an external .js file via src attribute
+    -->
+</head>
+<body>
+    <!-- & Header
+    ~ This is the space at the top of the webpage that will make it easier to understand and navigate the webpage
+    -->
+    <header class="flex-container">
+        <!--~ This will be the header logo and title -->
+        <img class="header-img" src="img/header-img/cherry-blossom-pink-maiden-behind-the-pink-vale.png" alt="Cherry Blossom Pink Maiden Behind The Pink Vale">
+        <hr class="vertical-divider">
+        <h1>The DOM</h1>
+        <hr class="vertical-divider">
+        <img class="header-img" src="img/header-img/cherry-blossom-pink-maiden-behind-the-pink-vale.png" alt="Cherry Blossom Pink Maiden Behind The Pink Vale">
+    </header>
+    <br>
+    <hr class="section-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Main
+    ~ This is where the main information of the webpage will go
+    -->
+    <main>
+        <section>
+            <h2>The DOM</h2>
+            <hr class="title-divider">
+            <br>
+            <ul>
+                <li>
+                    The following is known as the Document Object Model or the DOM. The browser views the DOM as a family tree that represents how a site's HTML elements are organized and related.
+                </li>
+                <li>
+                    <img class="dom-object-tree" src="img/main-img/document-object-model-tree.png" alt="Document Object Model Tree">
+                </li>
+            </ul>
+            <figure>
+
+            </figure>
+        </section>
+
+        <section>
+            <h2>The document Object</h2>
+            <hr class="title-divider">
+            <br>
+            <ul>
+                <li>
+                    When visiting a site, a new DOM tree is created. Each element under the &lt;header&gt; & &lt;body&gt; elements is like a fruit hanging in the tree. JavaScript allows access to any of these elements with a special document object
+                </li>
+                <li>
+                    Assume the following code is linked to an HTML document.
+                    <ul>
+                        <li>
+                            <code>
+                                console.log(document);
+                            </code>
+                        </li>
+                        <li>
+                            Everything found in that HTML file would be logged to the console within the inspect tool
+                        </li>
+                    </ul>
+                </li>
+
+            </ul>
+        </section>
+
+        <section>
+            <h2>.querySelector()</h2>
+            <hr class="title-divider">
+            <br>
+            <ul>
+                <li>
+                    <b>document</b> is very powerful as it can select anything in the HTML document via methods. One of those methods are <code>.querySelector()</code>
+                </li>
+                <li>
+                    <img class="query-selector-syntax" src="img/main-img/query-selector-syntax.png" alt="Query Selector Syntax">
+                </li>
+                <li>
+                    A string can be passed into the <code>.querySelector()</code> method that represents an element and returns the first instance of that element. The string can be either the <b>element name</b>, a <b>class name</b>, or an <b>id name</b>.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>.innerHTML</h2>
+            <hr class="title-divider">
+            <br>
+            <ul>
+                <li>
+                    Elements can be accessed with DOM methods but also can access the contents of those elements with properties like <code>.innerHTML</code>
+                </li>
+                <li>
+                    <img class="inner-html-syntax" src="img/main-img/inner-html-syntax.png" alt=" innerHTML Syntax">
+                </li>
+            </ul>
+        </section>
+    </main>
+    <br>
+    <hr class="section-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Footer
+    ~ This is where the important information will go that is not suitable for the <header> element
+        ~ i.e. copyright, links to extended sources, footnotes, etc...
+    -->
+    <footer class="flex-container">
+        <img class="footer-img" src="img/footer-img/maiden-gazing-green-eyes.png" alt="Maiden Gazing Green Eyes">
+        <hr class="vertical-divider">
+        <p>&copy; 2026 EtariaL33. All rights reserved.</p>
+        <hr class="vertical-divider">
+        <img class="footer-img" src="img/footer-img/maiden-gazing-green-eyes.png" alt="Maiden Gazing Green Eyes">
+    </footer>
+</body>
+</html>

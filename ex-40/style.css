@@ -1,0 +1,137 @@
+/* & This will import the 'Poiret One' font for the webpage */
+@import url('https://fonts.googleapis.com/css2?family=Poiret+One&display=swap');
+
+* {
+    /* ~ This makes the width and height include padding and border instead of adding them on top */
+    box-sizing: border-box;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & This will style the default appearance of the webpage */
+body {
+    background-color: #131313;
+    color: white;
+    font-family: 'Poiret One';
+    line-height: 1.7;
+    /* ~ This will remove the default browser spacing */
+    padding: 0;
+    margin: 0;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & This will style the header section of the webpage */
+header {
+    width: 95%;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.header-img {
+    width: 230px;
+    height: 250px;
+    border: 7px solid #d5ffc0;
+    padding: 10px;
+}
+
+/* ~ This will style the horizontal dividing line into a vertical dividing line */
+.vertical-divider {
+    width: 10px;
+    height: 250px;
+    background: linear-gradient(#d17 25%, #d5ffc0 75%) no-repeat;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+h1 {
+    width: max-content;
+    border-bottom: 7px solid #d5ffc0;
+    font-weight: 500;
+    font-size: 50px;
+    padding: 1px;
+    margin: auto;
+}
+
+/* ~ This will style the horizontal line dividing each section on the webpage */
+.section-divider {
+    width: 95%;
+    height: 10px;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%) no-repeat;
+    margin: auto;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & This will style the main section of the webpage */
+main {
+    width: 95%;
+    margin: auto;
+}
+
+h2 {
+    width: max-content;
+    font-weight: 500;
+    font-size: 30px;
+    padding: 10px;
+    margin: auto;
+}
+
+/* ~ This will style the horizontal dividing line that will follow the title of each section */
+.title-divider {
+    width: 50%;
+    height: 10px;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%) no-repeat;
+    margin: auto;
+}
+
+ul {
+    padding: 10px;
+    margin: auto;
+}
+
+li {
+    list-style: none;
+    font-size: 19px;
+    padding: 10px;
+}
+
+/* ~ This will style the marker of the list bullet */
+li::before {
+    content: '🌸';
+}
+
+.dom-object-tree {
+    width: 70%;
+    height: 400px;
+}
+
+.query-selector-syntax {
+    width: 45%;
+    height: 275px;
+}
+
+.inner-html-syntax {
+    width: 50%;
+    height: 100px;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & This will style the footer section of the webpage */
+footer {
+    width: 95%;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+.footer-img {
+    width: 230px;
+    height: 250px;
+    border: 7px solid #d17;
+    padding: 10px;
+}

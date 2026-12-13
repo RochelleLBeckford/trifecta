@@ -1,0 +1,196 @@
+/* & Import font: Poiret One */
+@import url("https://fonts.googleapis.com/css2?family=Handlee&family=Poiret+One&display=swap");
+
+* {
+    /* ~ Include width and height in padding & border */
+    box-sizing: border-box;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the default appearance */
+body {
+    background-color: #131313;
+    color: #ffffff;
+    font-family: "Poiret One";
+    line-height: 1.5;
+    letter-spacing: 0.1rem;
+    /* ~ Remove the default browser spacing */
+    padding: 0;
+    margin: 0;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the header section */
+header {
+    width: 95%;
+    max-width: 95%;
+    margin: 0 auto;
+    margin-top: 1rem;
+}
+
+.header-img {
+    width: 20%;
+    max-width: 15rem;
+    height: 17rem;
+    border: 3px solid #d5ffc0;
+    padding: 0.5rem;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.vertical-divider {
+    width: 0.5rem;
+    height: 17rem;
+    background: linear-gradient(#d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+h1 {
+    width: max-content;
+    font-weight: 500;
+    font-size: 3rem;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+.header-divider {
+    width: 95%;
+    height: 0.5rem;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+a {
+    width: max-content;
+    font-size: 1.3rem;
+    color: #ffffff;
+    text-decoration: none;
+    border: 3px solid #d5ffc0;
+    padding: 0.5rem;
+}
+
+.nav-list {
+    width: max-content;
+    list-style: none;
+    margin: 0 auto;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the main section */
+main {
+    width: 95%;
+    margin: 0 auto;
+}
+
+h2 {
+    width: max-content;
+    font-weight: 500;
+    font-size: 2rem;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+.title-divider {
+    width: 30%;
+    max-width: 20rem;
+    height: 0.5rem;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+ul {
+    width: 95%;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+li {
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+.add-event-listener-code {
+    width: 75%;
+    max-width: 40rem;
+    border: 3px solid #d5ffc0;
+    padding: 0.5rem;
+}
+
+.event-listener-img {
+    width: 35%;
+    max-width: 20rem;
+    height: 12rem;
+    border: 3px solid #d5ffc0;
+    padding: 0.5rem;
+}
+
+.main-divider {
+    width: 95%;
+    height: 0.5rem;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+}
+
+/* ~ Styling the Chill Pill II Page */
+#wrapper {
+    border: 3px solid #d5ffc0;
+    border-radius: 3px;
+    width: 90%;
+    margin: 15vh auto;
+    padding: 1rem;
+    text-align: center;
+    transition: background-color 0.5s ease-in-out;
+}
+
+#quote-section {
+    /* border: 3px solid #d5ffc0; */
+    border-radius: 5px;
+    width: 75%;
+    margin: 5rem auto;
+    background-color: #ffffff;
+}
+
+#quote-text {
+    border: 3px solid #d5ffc0;
+    width: 75%;
+    max-width: 50rem;
+    font-size: 1.3rem;
+    padding: 0.3rem;
+    margin: 0 auto;
+}
+
+#quote-button {
+    font-size:1.4rem;
+    border-radius: 0%;
+    font-family: "Poiret One";
+    color: #131313;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the footer section */
+footer {
+    width: 95%;
+    max-width: 95%;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+
+.footer-img {
+    width: 20%;
+    max-width: 15rem;
+    height: 17rem;
+    border: 3px solid #d5ffc0;
+    padding: 0.5rem;
+}
+
+p {
+    font-size: 1rem;
+}

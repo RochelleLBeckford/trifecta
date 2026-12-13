@@ -1,0 +1,206 @@
+/* & Import font: Poiret One */
+@import url('https://fonts.googleapis.com/css2?family=Handlee&family=Poiret+One&display=swap');
+
+* {
+    /* ~ Include width and height in padding & border */
+    box-sizing: border-box;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the default appearance */
+body {
+    background-color: #131313;
+    color: #ffffff;
+    font-family: 'Poiret One';
+    line-height: 1.5;
+    /* ~ Remove default browser spacing */
+    padding: 0;
+    margin: 0;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the header section */
+header {
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 1rem;
+}
+
+.header-img {
+    width: 20%;
+    height: 18rem;
+    border: 5px solid #d5ffc0;
+    padding: 0.5rem;
+}
+
+/* ~ Change dividing line to vertical dividing line */
+.vertical-divider {
+    width: 0.5rem;
+    height: 18rem;
+    background: linear-gradient(#d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+h1 {
+    width: max-content;
+    border-bottom: 5px solid #d5ffc0;
+    font-weight: 500;
+    font-size: 3rem;
+    padding: 0.5rem;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.header-divider {
+    width: 95%;
+    height: 0.5rem;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the main section */
+main {
+    width: 95%;
+    margin: 0 auto;
+}
+
+h2 {
+    width: max-content;
+    font-weight: 500;
+    font-size: 1.7rem;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+.title-divider {
+    width: 35%;
+    height: 0.5rem;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+ul {
+    width: 95%;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+.nav-list {
+    width: max-content;
+    list-style: none;
+    margin:0 auto
+}
+
+a {
+    width: max-content;
+    font-size: 1.1rem;
+    color: #ffffff;
+    text-decoration:none;
+    border: 5px solid #d5ffc0;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+li {
+    width: 100%;
+    font-size: 1.1rem;
+    margin: 0 auto;
+}
+
+.main-img {
+    width: 70%;
+}
+
+.main-divider {
+    width: 100%;
+    height: 0.5rem;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+#wrapper {
+    width: 95%;
+}
+
+#drake-pic-1 {
+    width: 100%;
+    height: 20rem;
+    border: 5px solid #d17;
+    background-color: #d7ba19;
+    padding: 0.5rem;
+}
+
+#drake-pic-2 {
+    width: 100%;
+    height: 20rem;
+    border: 5px solid #d17;
+    background-color: #d7ba19;
+    padding: 0.5rem;
+}
+
+.drake-ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 95%;
+}
+
+.drake-list {
+    list-style: none;
+}
+
+#heading-1 {
+    font-size: 2.5rem;
+}
+
+#heading-2 {
+    font-size: 2.5rem;
+}
+
+/* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+/* & Style the footer section */
+.footer-divider {
+    width: 95%;
+    height: 0.5rem;
+    background: linear-gradient(90deg, #d17 25%, #d5ffc0 75%)no-repeat;
+    margin: 0 auto;
+}
+
+footer {
+    width: 95%;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+
+.footer-img {
+    width: 20%;
+    height: 18rem;
+    border: 5px solid #d5ffc0;
+    padding: 0.5rem;
+}
+
+.footer-ul {
+    width: max-content;
+    margin: 0 auto;
+}
+
+.footer-list {
+    list-style: none;
+    text-align: center;
+    margin: 0 auto;
+}
+
+p {
+    font-size: 1rem;
+}

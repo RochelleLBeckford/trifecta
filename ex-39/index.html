@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--& Title of the Webpage -->
+    <title>Trifecta: Green Light Go!</title>
+    <!-- & Link the CSS file to add some style to the webpage -->
+    <link rel="stylesheet" href="style.css">
+    <!-- & Link the JS file to bring the webpage to life -->
+    <script src="script.js"></script>
+    <!--
+    ~ <script> can be placed in the <head> element or at the bottom of the <body> element
+    ~ Common way is to link an external .js file via src attribute
+    -->
+</head>
+<body onClick="changeLight()">
+    <!-- & Header
+    ~ This is the space at the top of the webpage that will make it easier to understand and navigate the webpage
+    -->
+    <header class="flex-container">
+        <!--~ This will be the header logo and title -->
+        <img class="header-img" src="img/header-img/cherry blossom pink maiden behind the pink vale.png" alt="Cherry Blossom Pink Maiden Behind The Pink Vale">
+        <hr class="vertical-divider">
+        <h1>Trifecta: Green Light Go!</h1>
+        <hr class="vertical-divider">
+        <img class="header-img" src="img/header-img/cherry blossom pink maiden behind the pink vale.png" alt="Cherry Blossom Pink Maiden Behind The Pink Vale">
+    </header>
+    <br>
+    <hr class="section-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Main
+    ~ This is where the main information of the webpage will go
+    -->
+    <main>
+        <h2>Click Anywhere!</h2>
+        <hr class="title-divider">
+        <br>
+
+        <ul id="traffic-light-list" class="traffic-light">
+            <li id="red" class="light"></li>
+            <li id="yellow" class="light"></li>
+            <li id="green" class="light"></li>
+        </ul>
+    </main>
+    <br>
+    <hr class="section-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Footer
+    ~ This is where the important information will go that is not suitable for the <header> element
+        ~ i.e. copyright, links to extended sources, footnotes, etc...
+    -->
+    <footer class="flex-container">
+        <img class="footer-img" src="img/footer-img/maiden-gazing-green-eyes.png" alt="Maiden Gazing Green Eyes">
+        <hr class="vertical-divider">
+        <p>&copy; 2026 EtariaL33. All rights reserved.</p>
+        <hr class="vertical-divider">
+        <img class="footer-img" src="img/footer-img/maiden-gazing-green-eyes.png" alt="Maiden Gazing Green Eyes">
+    </footer>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trifecta: Hotline Bling</title>
+    <!-- & Styles the webpage -->
+    <link rel="stylesheet" href="style.css">
+    <!-- & Brings the webpage to life -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- & Header: Logo and Title -->
+    <header id="title">
+        <header-logo class="flex-container">
+            <img class="header-img" src="img/header/maiden-and-her-basket-of-cherry-blossoms.png" alt="Maiden And Her Basket Of Cherry Blossoms">
+            <hr class="vertical-divider">
+            <h1>Hotline Bling</h1>
+            <hr class="vertical-divider">
+            <img class="header-img" src="img/header/maiden-and-her-basket-of-cherry-blossoms.png" alt="Maiden And Her Basket Of Cherry Blossoms">
+        </header-logo>
+
+        <nav-bar class="flex-container">
+            <ul>
+                <li class="nav-list">
+                    <a href="drake.html">
+                        Go To The Drake Meme Page
+                    </a>
+                </li>
+            </ul>
+        </nav-bar>
+    </header>
+    <br>
+    <hr class="header-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Main -->
+    <main>
+        <section>
+            <h2>Selecting HTML Elements</h2>
+            <hr class="title-divider">
+            <ul>
+                <li>
+                    The <b>document</b> object comes with methods and properties used for selecting one or more HTML elements.
+                </li>
+                <li>
+                    Two of the most commonly used methods are the following:
+                    <ul>
+                        <li>
+                            <b>.getElementById( )</b>
+                        </li>
+                        <li>
+                            <b>.getElementsByClassName( )</b>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    These methods accept strings as parameters, which represent an element that may exist in a connected HTML file.
+                </li>
+                <li>
+                    For instance:
+                    <figure>
+                        <img class="main-img" src="img/main/methods-accept-strings-as-parameters.png" alt="Methods Accept Strings As Parameters">
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <br>
+        <hr class="main-divider">
+        <br>
+
+        <section>
+            <h2>.getElementsByClassName( )</h2>
+            <hr class="title-divider">
+            <ul>
+                <li>
+                    Can select multiple elements if they share the same <b>class</b> attribute, using the <b>.getElementByClassName( )</b> method:
+                    <figure>
+                        <img class="main-img" src="img/main/get-elements-by-class-name-ex-1.png" alt="Get Elements By Class Name Ex. 1">
+                    </figure>
+                </li>
+                <li>
+                    This returned an <b>HTML Collection</b>. This object is similar to an array. It can access an individual element from this object via indices:
+                    <figure>
+                        <img class="main-img" src="img/main/get-elements-by-class-name-ex-2.png" alt="Get Elements By Class Name Ex.2">
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <br>
+        <hr class="main-divider">
+        <br>
+
+        <section>
+            <h2>.getElementById( )</h2>
+            <hr class="title-divider">
+            <ul>
+                <li>
+                    Can select an element with a matching <b>id</b> attribute, using the <b>.getElementById( )</b> method:
+                    <figure>
+                        <img class="main-img" src="img/main/get-element-by-id-ex-1.png" alt="Get Element By Id Ex. 1">
+                    </figure>
+                </li>
+                <li>
+                    It is possible to combine the <b>.getElementsBYClassName( )</b> and <b>.getElementById( )</b> methods.
+                </li>
+                <li>
+                    For instance, if want to select the first <b>&lt;p&gt;</b> paragraph element from the second <b>&lt;div&gt;</b> (with an <b>id</b> of <b>"posted"</b>), one way to do it is with <b>.getElementById("posted")</b> followed by <b>.querySelector("p")</b>:
+                    <figure>
+                        <img class="main-img" src="img/main/get-element-by-id-and-query-selector.png" alt="Get Element By Id And Query Selector">
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <br>
+        <hr class="main-divider">
+        <br>
+
+        <section>
+            <h2>Updating HTML Elements</h2>
+            <hr class="title-divider">
+            <ul>
+                <li>
+                    Some objects contain certain properties and methods. This includes the element objects returned by the <b>document</b> object methods!
+                </li>
+                <li>
+                    Depending on the element selected it is possible to gain access to its content with one of the following properties:
+                    <ul>
+                        <li>
+                            <b>.innerText</b>
+                        </li>
+                        <li>
+                            <b>.src</b>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>.innerText</h2>
+            <hr class="title-divider">
+            <ul>
+                <li>
+                    The <b>.innerText</b> property returns the rendered text inside of a selected element, including any newlines.
+                    <figure>
+                        <img class="main-img" src="img/main/get-element-by-id-ex-2.png" alt="Get Element By Id Ex. 2">
+                    </figure>
+                </li>
+                <li>
+                    Can also change the text of a selected element by assigning a new string value with the <b>.innerText</b> property:
+                    <figure>
+                        <img class="main-img" src="img/main/get-element-by-id-ex-3.png" alt="Get Element By Id Ex.3">
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <br>
+        <hr class="main-divider">
+        <br>
+
+        <section>
+            <h2>.src</h2>
+            <hr class="title-divider">
+            <ul>
+                <li>
+                    If working with an <b>&lt;img&gt;</b> image element, then we can access its <b>src</b> attribute with the <b>.src</b> property!
+                    <figure>
+                        <img class="main-img" src="img/main/query-selector-ex-1.png" alt="Query Selector Ex. 1">
+                    </figure>
+                </li>
+                <li>
+                    To change the image source, suppose there is a smiley face that is using e:
+                    <figure>
+                        <img class="main-img" src="img/main/query-selector-ex-2.png" alt="Query Selector Ex. 2">
+                        <img src="img/main/query-selector-ex-2a-sad-smiley.png" alt="Query Selector Ex. 2 Sad Smiley">
+                    </figure>
+                </li>
+                <li>
+                    Can update the image <b>.src</b> property by assigning a new string:
+                    <figure>
+                        <img class="main-img" src="img/main/query-selector-ex-3.png" alt="Query Selector Ex. 3">
+                        <img src="img/main/query-selector-ex-3a-happy-smiley.png" alt="Query Selector Ex. 3 Happy Smiley">
+                    </figure>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <br>
+    <hr class="footer-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Footer: copyright, links to sources, footnotes -->
+    <footer class="flex-container">
+        <img class="footer-img" src="img/footer/sketched maiden on the bamboo branch.png" alt="Sketched Maiden In The Bamboo Branch">
+        <hr class="vertical-divider">
+        <ul class="footer-ul">
+            <li class="footer-list">
+                <a href="#title">Go Back To The Top Of The Page</a>
+            </li>
+            <br>
+            <li class="footer-list">
+                <p>&copy; 2026 EtariaL33. All rights reserved.</p>
+            </li>
+        </ul>
+        <hr class="vertical-divider">
+        <img class="footer-img" src="img/footer/sketched maiden on the bamboo branch.png" alt="Sketched Maiden In The Bamboo Branch">
+    </footer>
+</body>
+</html>

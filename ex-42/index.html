@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trifecta: Mood Ring</title>
+    <!-- & Styling the webpage -->
+    <link rel="stylesheet" href="style.css">
+    <!-- & Brings the webpage to life -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- & Header: Logo & Title -->
+    <header>
+        <heading-banner class="flex-container">
+            <img class="header-img" src="img/header/bamboo-sword-maiden.png" alt="Bamboo Sword Maiden">
+            <hr class="vertical-divider">
+            <h1>Mood Ring</h1>
+            <hr class="vertical-divider">
+            <img class="header-img" src="img/header/bamboo-sword-maiden.png" alt="Bamboo Sword Maiden">
+        </heading-banner>
+        <br>
+
+        <nav-bar>
+            <ul>
+                <li class="nav-list">
+                    <a href="mood-rings.html">Go To The 'Mood Rings' Page</a>
+                </li>
+            </ul>
+        </nav-bar>
+    </header>
+    <br>
+    <hr class="header-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Main -->
+    <main>
+        <h2>Changing CSS Styles</h2>
+        <hr class="title-divider">
+        <br>
+
+        <ul>
+            <li>
+                Can use DOM methods to manipulate HTML content, but we can also change our CSS styles.
+            </li>
+            <li>
+                When selecting an element, can access its <b>.style</b> property.
+                <ul>
+                    <li>
+                        document.getElementById("posted").style;
+                    </li>
+                </ul>
+            </li>
+            <li>
+                From that can you use any of the common CSS properties such as the following:
+            </li>
+        </ul>
+
+        <!-- ~ Table for common CSS properties -->
+        <table>
+            <caption>
+                Common CSS Properties
+            </caption>
+            <br>
+            <thead class="column-title">
+                <tr>
+                    <th>CSS Property</th>
+                    <th>DOM Property</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>background-color</td>
+                    <td>backgroundColor</td>
+                </tr>
+                <tr>
+                    <td>border</td>
+                    <td>border</td>
+                </tr>
+                <tr>
+                    <td>border-radius</td>
+                    <td>borderRadius</td>
+                </tr>
+                <tr>
+                    <td>font-size</td>
+                    <td>fontSize</td>
+                </tr>
+                <tr>
+                    <td>margin</td>
+                    <td>margin</td>
+                </tr>
+                <tr>
+                    <td>padding</td>
+                    <td>padding</td>
+                </tr>
+                <tr>
+                    <td>text-align</td>
+                    <td>textAlign</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+
+        <ul>
+            <li>
+                <b>Important:</b> In the DOM, multi-word CSS properties are in <b>camelCase</b>
+            </li>
+            <li>
+                Can change the element's styling all from within the JavaScript:
+                <ul>
+                    <li>
+                        document.getElementById("posted").style.textAlign = "center";
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </main>
+    <br>
+    <hr class="main-divider">
+    <br>
+
+    <!-- & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+    <!-- & Footer: copyright, links to sources, footnotes -->
+    <footer class="flex-container">
+        <img class="footer-img" src="img/footer/cherry-blossom-ethereal-spring-fairy-laying-in-the-cherry-blossom-branches.png" alt="Cherry Blossom Ethereal Spring Fairy Laying In The Cherry Blossom Branches">
+        <hr class="footer-divider">
+        <p>&copy; 2026 EtariaL33. All rights reserved.</p>
+        <hr class="footer-divider">
+        <img class="footer-img" src="img/footer/cherry-blossom-ethereal-spring-fairy-laying-in-the-cherry-blossom-branches.png" alt="Cherry Blossom Ethereal Spring Fairy Laying In The Cherry Blossom Branches">
+    </footer>
+</body>
+</html>
+
