@@ -13,7 +13,7 @@ body {
     font-family: "Poiret One";
     line-height: 2;
     letter-spacing: 0.1rem;
-    min-height: 110vh;
+    min-height: 115vh;
     display: flex;
     flex-direction: column;
     /* ~ Remove the default browser spacing */
