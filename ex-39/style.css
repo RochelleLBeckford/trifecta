@@ -15,6 +15,10 @@ body {
     color: white;
     font-family: 'Poiret One';
     line-height: 1.7;
+    letter-spacing: 0.1rem;
+    min-height: 110vh;
+    display: flex;
+    flex-direction: column;
     /* ~ This will remove the default browser spacing */
     padding: 0;
     margin: 0;
@@ -71,6 +75,7 @@ h1 {
 /* & This will style the main section of the webpage */
 main {
     width: 95%;
+    flex: 1;
     margin: auto;
 }
 
@@ -119,8 +124,8 @@ h2 {
 /* & This will style the footer section of the webpage */
 footer {
     width: 95%;
-    margin: auto;
-    margin-bottom: 10px;
+    margin: 0 auto;
+    margin-bottom: 1.5rem;
 }
 
 .footer-img {
