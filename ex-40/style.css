@@ -106,18 +106,30 @@ li::before {
 }
 
 .dom-object-tree {
-    width: 70%;
-    height: 400px;
+    width: 60%;
+    height: 20rem;
+    display: block;
+    border: 3px solid #d5ffc0;
+    padding: 0.7rem;
+    margin: 0 auto;
 }
 
 .query-selector-syntax {
-    width: 45%;
-    height: 275px;
+    width: 50%;
+    height: 17rem;
+    border: 3px solid #d5ffc0;
+    display: block;
+    padding: 0.7rem;
+    margin: 0 auto;
 }
 
 .inner-html-syntax {
     width: 50%;
-    height: 100px;
+    height: 8rem;
+    border: 3px solid #d5ffc0;
+    display: block;
+    padding: 0.7rem;
+    margin: 0 auto;
 }
 
 /* & ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
