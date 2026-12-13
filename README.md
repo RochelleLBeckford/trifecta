@@ -190,9 +190,9 @@
 <hr>
 
 -   [ ] Links to visit the webpages for each section:
-    -   [ ] <a href="https://rlb-green-light-go.netlify.app/" target="_blank">🌸 Green Light Go 🌸</a>
-    -   [ ] <a href="https://rlb-the-dom.netlify.app/" target="_blank">🌸 The DOM 🌸</a>
-    -   [ ] <a href="https://rlb-hotline-bling.netlify.app/" target="_blank">🌸 Hotline Bling 🌸</a>
-    -   [ ] <a href="https://rlb-mood-ring.netlify.app/" target="_blank">🌸 Mood Ring 🌸</a>
-    -   [ ] <a href="https://rlb-chill-pill.netlify.app/" target="_blank">🌸 Chill Pill 🌸</a>
-    -   [ ] <a href="https://rlb-cap-that.netlify.app/" target="_blank">🌸 Cap That 🌸</a>
+    -   [ ] <a href="https://rlb-green-light-go.netlify.app/" target="_blank" style="color: #ffffff">🌸 Green Light Go 🌸</a>
+    -   [ ] <a href="https://rlb-the-dom.netlify.app/" target="_blank" style="color: #ffffff">🌸 The DOM 🌸</a>
+    -   [ ] <a href="https://rlb-hotline-bling.netlify.app/" target="_blank" style="color: #ffffff">🌸 Hotline Bling 🌸</a>
+    -   [ ] <a href="https://rlb-mood-ring.netlify.app/" target="_blank" style="color: #ffffff">🌸 Mood Ring 🌸</a>
+    -   [ ] <a href="https://rlb-chill-pill.netlify.app/" target="_blank" style="color: #ffffff">🌸 Chill Pill 🌸</a>
+    -   [ ] <a href="https://rlb-cap-that.netlify.app/" target="_blank" style="color: #ffffff">🌸 Cap That 🌸</a>
